@@ -4,13 +4,13 @@
 
 Comparé à d'autres projets axés sur le mécanisme "Reflection, LP Acquisition, & Burn", le chien sauvage africain vous apportera l'expérience ultime de la fusée.
 
-Notre philosophie de E = mc2 est ** "commerce = déflation" ** et ** "holding = valeur ajoutée passive" **
+Notre philosophie de E = mc2 est "commerce = déflation"  et  "holding = valeur ajoutée passive" 
 
 $ AWD est un jeton de gouvernance pour African Wild Dog Project.
 
-** Adresse du contrat BSC: ** 0x2d40Cb840CBB1E22fE9CFf65236D47be992Bd9B3 https://www.bscscan.com/token/0x2d40Cb840CBB1E22fE9CFf65236D47be992Bd9B3
+Adresse du contrat BSC:  0x2d40Cb840CBB1E22fE9CFf65236D47be992Bd9B3 https://www.bscscan.com/token/0x2d40Cb840CBB1E22fE9CFf65236D47be992Bd9B3
 
-** LIRE LE CONTRAT: ** https://www.bscscan.com/token/0x2d40Cb840CBB1E22fE9CFf65236D47be992Bd9B3#readContract
+LIRE LE CONTRAT:  https://www.bscscan.com/token/0x2d40Cb840CBB1E22fE9CFf65236D47be992Bd9B3#readContract
 
 ## La base du succès du projet African Wild Dog
 
@@ -33,9 +33,9 @@ $ AWD est un jeton de gouvernance pour African Wild Dog Project.
 1. Axé sur la communauté, croyez au pouvoir de la communauté.
 2. Basé sur Binance Smart Chain, tirez parti de Binance.
 3. La diffusion initiale complète garantit à 100% l'équité et la justice.
-4. Le trading conduit automatiquement à une déflation extrême (** BURN **).
-5. Le trading ajoute automatiquement de la liquidité (** Acquisition LP **).
-6. Le trading distribue automatiquement des dividendes aux détenteurs de jetons (** Réflexion **).
+4. Le trading conduit automatiquement à une déflation extrême (BURN).
+5. Le trading ajoute automatiquement de la liquidité (Acquisition LP).
+6. Le trading distribue automatiquement des dividendes aux détenteurs de jetons (Réflexion).
 
 ![](https://cdn.discordapp.com/attachments/815933297846779914/835075250571968532/M19872_so4uekOCCRfIvijksMFlGIMrVMBIu5XedvJMzZ6hNUE5493XUZcv2.jpg)
 
