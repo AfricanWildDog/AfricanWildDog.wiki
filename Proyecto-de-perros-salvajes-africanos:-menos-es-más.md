@@ -1,5 +1,8 @@
 # Proyecto de perros salvajes africanos: menos es más
 
+## ¿Por qué es tan simple African Wild Dog Project?
+### Porque no necesita ser elegante. Los proyectos de Crypto se han atascado con basura innecesaria porque te hace sentir suave que mirar algo genial y wow no es tan simple, oh genial, te hace rico.
+
 ## Introduación
 
 En comparación con otros proyectos que se centran en el "mecanismo de reflexión, adquisición de LP y quemado", el perro salvaje africano le brindará la mejor experiencia de cohete.
