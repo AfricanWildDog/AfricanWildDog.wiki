@@ -1,5 +1,8 @@
 # African Wild Dog Project - Moins c'est plus
 
+## Pourquoi le projet African Wild Dog est-il si simple?
+### Parce qu'il n'a pas besoin d'être sophistiqué. Les projets Crypto sont devenus obstrués par des conneries inutiles parce que vous vous sentez suave que votre recherche de quelque chose de cool et wow n'est pas si simple, oh cool, cela vous rend riche.
+
 ## Introduction
 
 Comparé à d'autres projets axés sur le mécanisme "Reflection, LP Acquisition, & Burn", le chien sauvage africain vous apportera l'expérience ultime de la fusée.
